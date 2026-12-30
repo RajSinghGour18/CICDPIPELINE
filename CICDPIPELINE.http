@@ -1,0 +1,6 @@
+@CICDPIPELINE_HostAddress = http://localhost:5016
+
+GET {{CICDPIPELINE_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
